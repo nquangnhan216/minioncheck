@@ -73,7 +73,7 @@ pytest -v
 
 ## Demo Video
 
-- **Demo Video (1–5 min):** *(Add link after recording `minioncheck audit . --deep` + `minioncheck ask` live run)*
+- **Demo Video (1:01, 720p MP4):** [`demo/minioncheck_demo.mp4`](demo/minioncheck_demo.mp4) — walks through `pytest -v` (6/6 passing), live `minioncheck audit .` with `gemini-3.5-flash-lite` streaming tool calls and `TriageReport` output, and `minioncheck ask` durable session follow-up.
 
 ---
 
